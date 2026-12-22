@@ -6,11 +6,11 @@
 */
 
 /* .C calls */
-extern void fit_fkml(void *, void *, void *, void *, void *, void *, void *, void *, void *, void *, void *, void *, void *, void *, void *);
-extern void gl_fm5_distfunc(void *, void *, void *, void *, void *, void *, void *, void *, void *, void *, void *, void *);
-extern void gl_fmkl_distfunc(void *, void *, void *, void *, void *, void *, void *, void *, void *, void *, void *);
-extern void gl_rs_distfunc(void *, void *, void *, void *, void *, void *, void *, void *, void *, void *, void *);
-extern void gl_vsk_distfunc(void *, void *, void *, void *, void *, void *, void *, void *, void *, void *, void *);
+extern void fit_fkml(int *method, double *l1, double *l2, double *l3, double *l4, double x[], int *n, double *penalty_value, double *t1, double *t2, double *l1_tl, double *l2_tl, int *valid_tl, double *out, double *p_to_inverse_eps);
+extern void gl_fm5_distfunc(double *pa, double *pb, double *pc, double *pd, double *pe, double *pu1, double *pu2, double *pxacc, int *max_it, double *ecks, double *u, int *lengthofdata);
+extern void gl_fmkl_distfunc(double *pa, double *pb, double *pc, double *pd, double *pu1, double *pu2, double *pxacc, int *max_it, double *ecks, double *u, int *lengthofdata);
+extern void gl_rs_distfunc(double *pa, double *pb, double *pc, double *pd, double *px1, double *px2, double *pxacc, int *max_it, double *ecks, double *u, int *pl);
+extern void gl_vsk_distfunc(double *pa, double *pb, double *pc, double *pd, double *pu1, double *pu2, double *pxacc, int *max_it, double *ecks, double *u, int *lengthofdata);
 
 static const R_CMethodDef CEntries[] = {
     {"fit_fkml",         (DL_FUNC) &fit_fkml,         15},
